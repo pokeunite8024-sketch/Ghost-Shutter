@@ -1,6 +1,6 @@
 # 🚩 CTF Steganography Challenge: Operation Ghost Shutter
 
-**Category:** Steganography / Forensics / Cryptography  
+**Category:** Steganography 
 **Difficulty:** Beginner (★☆☆☆☆)  
 **Author:** Cyber Intelligence Division  
 **Target File:** `challenge_photo.jpg`
